@@ -4,7 +4,7 @@
   "scripts": {
     "ng": "node --openssl-legacy-provider ./node_modules/@angular/cli/bin/ng",
     "start": "node --openssl-legacy-provider ./node_modules/@angular/cli/bin/ng serve",
-    "build": "node --openssl-legacy-provider ./node_modules/@angular/cli/bin/ng build --aot --build-optimizer --prod --vendor-chunk",
+    "build": "node scripts/use-api-origin.mjs && node --openssl-legacy-provider ./node_modules/@angular/cli/bin/ng build --aot --build-optimizer --prod --vendor-chunk",
     "test": "node --openssl-legacy-provider ./node_modules/@angular/cli/bin/ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
